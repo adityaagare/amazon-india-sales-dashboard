@@ -30,7 +30,7 @@ I built this Excel dashboard — *Executive Management Overview* — to analyze 
 * **Cancellation Rate %:** `=IFERROR(Cancelled Orders / Total Orders, 0)` → **5.00%** (500 / 10,000)
 
 ## 5. Dashboard Preview
-![Dashboard](screenshots/dashboard.png)  
+![Dashboard](screenshots/Screenshot1.png)  
 *(A full one-page export is also available in `screenshots/dashboard.pdf`.)*
 
 ## 6. Key Findings
