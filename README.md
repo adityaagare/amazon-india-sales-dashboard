@@ -32,7 +32,7 @@ I built this Excel dashboard - *Executive Management Overview* - to analyze Amaz
 ## 5. Dashboard Preview
 ![Dashboard](screenshots/Screenshot1.PNG)
 ![Dashboard Charts](screenshots/Screenshot2.PNG)
-*(A full one-page export is also available in `screenshots/dashboard.pdf`.)*
+*(A full one-page export is also available in `screenshots/Dashboard.pdf`.)*
 
 ## 6. Key Findings
 1. **Electronics drives most of the revenue:** *Electronics & Mobiles* alone brings in **₹12.36 Cr** (**79.32%** of total sales) and **₹2.63 Cr** in profit. *Home & Kitchen* comes second at **₹1.80 Cr** (11.54%), followed by *Apparel & Fashion* at **₹98.31 L** (6.31%). Top products in the dashboard include *5G Smartphone*, *Smartwatch*, *Wireless Earbuds*, *Power Bank 20000mAh*, and *Water Purifier*.
