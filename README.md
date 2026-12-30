@@ -1,10 +1,10 @@
 # Amazon India Sales Dashboard
 
-**Student:** Aditya Santosh Agare  
-**Tool Used:** Microsoft Excel  
+**Student:** Aditya Santosh Agare
+**Tool Used:** Microsoft Excel
 
 ## 1. Project Overview
-I built this Excel dashboard — *Executive Management Overview* — to analyze Amazon India sales data across categories, products, payment methods, fulfillment types, and monthly trends. The goal was to get a clear picture of sales and profit, see which categories and products bring in the most money, and keep an eye on returns and cancellations.
+I built this Excel dashboard - *Executive Management Overview* - to analyze Amazon India sales data across categories, products, payment methods, fulfillment types, and monthly trends. The goal was to get a clear picture of sales and profit, see which categories and products bring in the most money, and keep an eye on returns and cancellations.
 
 ## 2. Dataset
 * **Rows & Columns:** 10,000 rows and 14 columns (`Main` sheet)
@@ -30,7 +30,8 @@ I built this Excel dashboard — *Executive Management Overview* — to analyze 
 * **Cancellation Rate %:** `=IFERROR(Cancelled Orders / Total Orders, 0)` → **5.00%** (500 / 10,000)
 
 ## 5. Dashboard Preview
-![Dashboard](screenshots/Screenshot1.png)  
+![Dashboard](screenshots/Screenshot1.PNG)
+![Dashboard Charts](screenshots/Screenshot2.PNG)
 *(A full one-page export is also available in `screenshots/dashboard.pdf`.)*
 
 ## 6. Key Findings
@@ -50,8 +51,3 @@ There are three slicers on the `Dashboard` sheet that filter the visuals togethe
 * **Category:** Pick one or more product categories to zoom in on their numbers.
 * **Fulfillment:** Compare orders fulfilled by *Amazon (FBA)*, *Seller Flex*, and *Merchant (FBM)*.
 * **Order_Status:** Filter between *Delivered*, *Shipped*, *Returned*, and *Cancelled*.
-
-## 9. Limitations
-* The data stops at **30 August 2026**, which is why the September–December months on the monthly chart appear lower (they only include two years of data instead of three).
-* There is no customer demographic data, ad spend, or specific reason listed for why an order was returned or cancelled.
-```[cite: 8]
